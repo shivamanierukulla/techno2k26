@@ -1,0 +1,25 @@
+.env
+# dependencies
+node_modules/
+
+# environment variables
+.env
+.env.local
+.env.development
+.env.production
+
+# build folders
+dist/
+build/
+
+# logs
+logs/
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# uploads (if user-generated)
+uploads/
